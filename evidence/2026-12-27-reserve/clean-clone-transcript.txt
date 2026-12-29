@@ -1,0 +1,41 @@
+Clean-copy verification, 2026-12-27
+Pack: pack-reserve (reserve and owner count)
+Pinned upstream commit: 0085a1ff885d6a446369cf73a4430f75af22be55
+
+$ cp -a /tmp/night27/pack-reserve /tmp/night27/clone-reserve
+$ diff -r /tmp/night27/pack-reserve /tmp/night27/clone-reserve
+(no output; byte-identical, exit 0)
+
+$ cd /tmp/night27/clone-reserve
+$ python3 evidence/2026-12-27-reserve/harness/model.py /tmp/clone-reserve.json > /tmp/clone-reserve.log
+(exit 0)
+$ tail -n 2 /tmp/clone-reserve.log
+passed 59/59
+digest_sha256 9ff671cc34e14b430a7318306d4cc62c0ecbf0e48acf257f94bb998aac8cccbe
+$ diff evidence/2026-12-27-reserve/logs/harness.json /tmp/clone-reserve.json
+(no output; byte-identical, exit 0)
+$ diff evidence/2026-12-27-reserve/logs/harness.log /tmp/clone-reserve.log
+(no output; byte-identical, exit 0)
+
+$ cd evidence/2026-12-27-reserve && sha256sum -c MANIFEST.sha256
+INDEX.md: OK
+REPORT.md: OK
+clean-clone-transcript.txt: OK
+harness/model.py: OK
+logs/harness.json: OK
+logs/harness.log: OK
+scripts/verify-upstream-pin.sh: OK
+(exit 0; 7 files OK)
+
+$ cp -a /tmp/night27/clone-reserve/evidence/2026-12-27-reserve /tmp/night27/tamper-reserve
+$ printf 'x' >> /tmp/night27/tamper-reserve/REPORT.md
+$ cd /tmp/night27/tamper-reserve && sha256sum -c MANIFEST.sha256
+INDEX.md: OK
+REPORT.md: FAILED
+clean-clone-transcript.txt: OK
+harness/model.py: OK
+logs/harness.json: OK
+logs/harness.log: OK
+scripts/verify-upstream-pin.sh: OK
+sha256sum: WARNING: 1 computed checksum did NOT match
+(exit 1, as required)
