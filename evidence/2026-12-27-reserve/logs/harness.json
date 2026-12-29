@@ -1,0 +1,406 @@
+{
+  "cases": [
+    {
+      "actual": 10000000,
+      "expected": 10000000,
+      "name": "reserve_owner0_is_base",
+      "pass": true
+    },
+    {
+      "actual": 12000000,
+      "expected": 12000000,
+      "name": "reserve_owner1",
+      "pass": true
+    },
+    {
+      "actual": 14000000,
+      "expected": 14000000,
+      "name": "reserve_owner2",
+      "pass": true
+    },
+    {
+      "actual": 20000000,
+      "expected": 20000000,
+      "name": "reserve_owner5",
+      "pass": true
+    },
+    {
+      "actual": 30000000,
+      "expected": 30000000,
+      "name": "reserve_owner10",
+      "pass": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "reserve_zero_increment",
+      "pass": true
+    },
+    {
+      "actual": 15,
+      "expected": 15,
+      "name": "reserve_zero_base",
+      "pass": true
+    },
+    {
+      "actual": 2010000000,
+      "expected": 2010000000,
+      "name": "reserve_owner1000",
+      "pass": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "confine_plus1",
+      "pass": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "confine_minus1",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "confine_underflow_to_zero",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "confine_large_negative_to_zero",
+      "pass": true
+    },
+    {
+      "actual": 4294967295,
+      "expected": 4294967295,
+      "name": "confine_overflow_clamps_max",
+      "pass": true
+    },
+    {
+      "actual": 4294967295,
+      "expected": 4294967295,
+      "name": "confine_near_max_plus2_clamps",
+      "pass": true
+    },
+    {
+      "actual": 5,
+      "expected": 5,
+      "name": "confine_zero_adjustment",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "confine_zero_zero",
+      "pass": true
+    },
+    {
+      "actual": 15000000,
+      "expected": 15000000,
+      "name": "liquid_owner0",
+      "pass": true
+    },
+    {
+      "actual": 5000000,
+      "expected": 5000000,
+      "name": "liquid_owner5",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "liquid_below_reserve_is_zero",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "liquid_exactly_reserve_is_zero",
+      "pass": true
+    },
+    {
+      "actual": 25000000,
+      "expected": 25000000,
+      "name": "liquid_pseudo_no_reserve",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "liquid_missing_account_zero",
+      "pass": true
+    },
+    {
+      "actual": 13000000,
+      "expected": 13000000,
+      "name": "liquid_adj_plus1",
+      "pass": true
+    },
+    {
+      "actual": 15000000,
+      "expected": 15000000,
+      "name": "liquid_adj_minus1_frees",
+      "pass": true
+    },
+    {
+      "actual": null,
+      "expected": null,
+      "name": "adjust_null_sle_noop",
+      "pass": true
+    },
+    {
+      "actual": 1,
+      "expected": 1,
+      "name": "adjust_create_plus1",
+      "pass": true
+    },
+    {
+      "actual": 0,
+      "expected": 0,
+      "name": "adjust_delete_minus1",
+      "pass": true
+    },
+    {
+      "actual": 13,
+      "expected": 13,
+      "name": "adjust_ticket_batch_plus10",
+      "pass": true
+    },
+    {
+      "actual": 3,
+      "expected": 3,
+      "name": "adjust_pair_minus2",
+      "pass": true
+    },
+    {
+      "actual": 4294967295,
+      "expected": 4294967295,
+      "name": "adjust_overflow_clamps",
+      "pass": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "sandbox_record_raise",
+      "pass": true
+    },
+    {
+      "actual": 4,
+      "expected": 4,
+      "name": "sandbox_record_delete_keeps_max",
+      "pass": true
+    },
+    {
+      "actual": 7,
+      "expected": 7,
+      "name": "sandbox_records_keep_max",
+      "pass": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "sandbox_hook_above_records",
+      "pass": true
+    },
+    {
+      "actual": 6,
+      "expected": 6,
+      "name": "sandbox_no_record_identity",
+      "pass": true
+    },
+    {
+      "actual": 9,
+      "expected": 9,
+      "name": "sandbox_apply_merge_max",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "strict_create_one_drop_short",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "strict_create_exact_reserve_passes",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "strict_create_owner1_short",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grace_trustline_owner0_no_reserve",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grace_trustline_owner1_no_reserve",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "grace_trustline_owner2_enforced_short",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grace_trustline_owner2_exact_passes",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grace_owner3_exact_passes",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "grace_mptoken_owner1_no_reserve",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "grace_mptoken_owner2_enforced",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "ticket_batch_exact_passes",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "ticket_batch_one_drop_short",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "signer_list_one_exact_passes",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "signer_list_three_short",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "payment_gate_exact_passes",
+      "pass": true
+    },
+    {
+      "actual": false,
+      "expected": false,
+      "name": "payment_gate_one_drop_short",
+      "pass": true
+    },
+    {
+      "actual": true,
+      "expected": true,
+      "name": "payment_gate_fee_above_reserve",
+      "pass": true
+    },
+    {
+      "actual": [
+        10000000,
+        2000000,
+        true
+      ],
+      "expected": [
+        10000000,
+        2000000,
+        true
+      ],
+      "name": "load_old_fields_only",
+      "pass": true
+    },
+    {
+      "actual": [
+        1000000,
+        200000,
+        true
+      ],
+      "expected": [
+        1000000,
+        200000,
+        true
+      ],
+      "name": "load_new_fields_with_amendment",
+      "pass": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        false
+      ],
+      "expected": [
+        1,
+        2,
+        false
+      ],
+      "name": "load_old_and_new_rejected",
+      "pass": true
+    },
+    {
+      "actual": [
+        1,
+        2,
+        false
+      ],
+      "expected": [
+        1,
+        2,
+        false
+      ],
+      "name": "load_new_without_amendment_rejected",
+      "pass": true
+    },
+    {
+      "actual": [
+        10000000,
+        2000000
+      ],
+      "expected": [
+        10000000,
+        2000000
+      ],
+      "name": "default_fees_fill_zero",
+      "pass": true
+    },
+    {
+      "actual": [
+        3,
+        4
+      ],
+      "expected": [
+        3,
+        4
+      ],
+      "name": "default_fees_keep_nonzero",
+      "pass": true
+    }
+  ],
+  "digest_sha256": "9ff671cc34e14b430a7318306d4cc62c0ecbf0e48acf257f94bb998aac8cccbe",
+  "model": "synthetic; does not execute postfiatd",
+  "passed": 59,
+  "total": 59
+}

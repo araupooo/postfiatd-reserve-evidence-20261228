@@ -1,0 +1,61 @@
+PASS reserve_owner0_is_base actual=10000000 expected=10000000
+PASS reserve_owner1 actual=12000000 expected=12000000
+PASS reserve_owner2 actual=14000000 expected=14000000
+PASS reserve_owner5 actual=20000000 expected=20000000
+PASS reserve_owner10 actual=30000000 expected=30000000
+PASS reserve_zero_increment actual=1 expected=1
+PASS reserve_zero_base actual=15 expected=15
+PASS reserve_owner1000 actual=2010000000 expected=2010000000
+PASS confine_plus1 actual=6 expected=6
+PASS confine_minus1 actual=4 expected=4
+PASS confine_underflow_to_zero actual=0 expected=0
+PASS confine_large_negative_to_zero actual=0 expected=0
+PASS confine_overflow_clamps_max actual=4294967295 expected=4294967295
+PASS confine_near_max_plus2_clamps actual=4294967295 expected=4294967295
+PASS confine_zero_adjustment actual=5 expected=5
+PASS confine_zero_zero actual=0 expected=0
+PASS liquid_owner0 actual=15000000 expected=15000000
+PASS liquid_owner5 actual=5000000 expected=5000000
+PASS liquid_below_reserve_is_zero actual=0 expected=0
+PASS liquid_exactly_reserve_is_zero actual=0 expected=0
+PASS liquid_pseudo_no_reserve actual=25000000 expected=25000000
+PASS liquid_missing_account_zero actual=0 expected=0
+PASS liquid_adj_plus1 actual=13000000 expected=13000000
+PASS liquid_adj_minus1_frees actual=15000000 expected=15000000
+PASS adjust_null_sle_noop actual=None expected=None
+PASS adjust_create_plus1 actual=1 expected=1
+PASS adjust_delete_minus1 actual=0 expected=0
+PASS adjust_ticket_batch_plus10 actual=13 expected=13
+PASS adjust_pair_minus2 actual=3 expected=3
+PASS adjust_overflow_clamps actual=4294967295 expected=4294967295
+PASS sandbox_record_raise actual=4 expected=4
+PASS sandbox_record_delete_keeps_max actual=4 expected=4
+PASS sandbox_records_keep_max actual=7 expected=7
+PASS sandbox_hook_above_records actual=6 expected=6
+PASS sandbox_no_record_identity actual=6 expected=6
+PASS sandbox_apply_merge_max actual=9 expected=9
+PASS strict_create_one_drop_short actual=False expected=False
+PASS strict_create_exact_reserve_passes actual=True expected=True
+PASS strict_create_owner1_short actual=False expected=False
+PASS grace_trustline_owner0_no_reserve actual=True expected=True
+PASS grace_trustline_owner1_no_reserve actual=True expected=True
+PASS grace_trustline_owner2_enforced_short actual=False expected=False
+PASS grace_trustline_owner2_exact_passes actual=True expected=True
+PASS grace_owner3_exact_passes actual=True expected=True
+PASS grace_mptoken_owner1_no_reserve actual=True expected=True
+PASS grace_mptoken_owner2_enforced actual=False expected=False
+PASS ticket_batch_exact_passes actual=True expected=True
+PASS ticket_batch_one_drop_short actual=False expected=False
+PASS signer_list_one_exact_passes actual=True expected=True
+PASS signer_list_three_short actual=False expected=False
+PASS payment_gate_exact_passes actual=True expected=True
+PASS payment_gate_one_drop_short actual=False expected=False
+PASS payment_gate_fee_above_reserve actual=True expected=True
+PASS load_old_fields_only actual=(10000000, 2000000, True) expected=(10000000, 2000000, True)
+PASS load_new_fields_with_amendment actual=(1000000, 200000, True) expected=(1000000, 200000, True)
+PASS load_old_and_new_rejected actual=(1, 2, False) expected=(1, 2, False)
+PASS load_new_without_amendment_rejected actual=(1, 2, False) expected=(1, 2, False)
+PASS default_fees_fill_zero actual=(10000000, 2000000) expected=(10000000, 2000000)
+PASS default_fees_keep_nonzero actual=(3, 4) expected=(3, 4)
+passed 59/59
+digest_sha256 9ff671cc34e14b430a7318306d4cc62c0ecbf0e48acf257f94bb998aac8cccbe
