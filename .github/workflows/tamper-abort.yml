@@ -1,0 +1,21 @@
+name: tamper-abort
+"on": [push, pull_request]
+jobs:
+  tamper:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Clean manifest passes
+        run: cd evidence/2026-12-27-reserve && sha256sum -c MANIFEST.sha256
+      - name: Tampered copy must fail manifest check
+        run: |
+          cp -a evidence/2026-12-27-reserve /tmp/tampered
+          printf 'x' >> /tmp/tampered/REPORT.md
+          cd /tmp/tampered
+          if sha256sum -c MANIFEST.sha256; then
+            echo "tamper was not detected"
+            exit 1
+          fi
+          echo "tamper detected as required"
+      - name: Upstream pin script invoked via bash
+        run: bash evidence/2026-12-27-reserve/scripts/verify-upstream-pin.sh "${UPSTREAM_DIR:-}"
